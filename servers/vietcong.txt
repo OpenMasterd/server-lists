@@ -1,7 +1,7 @@
 # Server address list for Vietcong (vietcong)
-# Last fetch (UTC): 2026-11-29T19:35:39Z
+# Last fetch (UTC): 2026-12-01T00:26:20Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 131
+# Active servers found: 133
 # Sources:
 #   - cache: 131 found
 #   - gamespy1://master.openspy.net:28900: 35 found
@@ -26,6 +26,7 @@
 77.133.1.41:15426
 77.133.1.41:15427
 77.133.1.41:15428
+81.57.138.204:5425
 87.236.195.76:5425
 87.236.195.76:5426
 87.236.195.76:5427
@@ -128,6 +129,7 @@
 186.58.29.93:5425
 186.58.54.134:5425
 186.58.54.163:5425
+186.58.55.122:5425
 186.58.79.234:5425
 186.58.125.73:5425
 186.58.127.64:15425

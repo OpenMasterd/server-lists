@@ -1,5 +1,5 @@
 # Server address list for Deer Hunter 2004 (dh2004)
-# Last fetch (UTC): 2026-11-29T19:35:39Z
+# Last fetch (UTC): 2026-12-01T00:26:20Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 3
 # Sources:
