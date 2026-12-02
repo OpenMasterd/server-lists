@@ -1,10 +1,10 @@
 # Server address list for Unreal Tournament 2003 (ut2)
-# Last fetch (UTC): 2026-12-01T00:26:20Z
+# Last fetch (UTC): 2026-12-02T09:33:13Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 7787
 # Active servers found: 22
 # Sources:
 #   - cache: 22 found
-#   - gamespy1://master.openspy.net:28900: 10 found
+#   - gamespy1://master.openspy.net:28900: 7 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #

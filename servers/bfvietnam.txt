@@ -1,10 +1,10 @@
 # Server address list for Battlefield: Vietnam (bfvietnam)
-# Last fetch (UTC): 2026-12-01T00:26:20Z
+# Last fetch (UTC): 2026-12-02T09:33:12Z
 # Category: EA / DICE | Protocol: gamespy2 | Default Port: 6500
-# Active servers found: 23
+# Active servers found: 24
 # Sources:
-#   - cache: 22 found
-#   - gamespy2://master.openspy.net:28900: 13 found
+#   - cache: 23 found
+#   - gamespy2://master.openspy.net:28900: 12 found
 #   - gamespy2://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -29,5 +29,6 @@
 185.203.133.2:23011
 188.245.154.232:23002
 188.245.154.232:23003
+194.230.144.145:43884
 194.230.144.173:44172
 194.230.144.173:45086

@@ -1,10 +1,10 @@
 # Server address list for THUG Pro (thugpro)
-# Last fetch (UTC): 2026-12-01T00:26:20Z
+# Last fetch (UTC): 2026-12-02T09:33:13Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 0
-# Active servers found: 125
+# Active servers found: 128
 # Sources:
-#   - cache: 122 found
-#   - gamespy1://master.openspy.net:28900: 8 found
+#   - cache: 125 found
+#   - gamespy1://master.openspy.net:28900: 7 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -82,6 +82,7 @@
 104.33.208.116:52455
 104.33.208.116:53134
 104.33.208.116:53326
+104.33.208.116:54836
 104.33.208.116:54853
 104.33.208.116:55646
 104.33.208.116:56243
@@ -109,11 +110,13 @@
 104.33.208.116:64296
 104.33.208.116:64568
 104.33.208.116:64927
+104.51.101.101:5153
 107.15.113.242:1163
 107.15.113.242:5153
 107.116.101.1:6214
 108.49.231.203:5153
 108.204.225.149:5153
+125.238.91.101:5153
 135.26.150.210:5153
 135.136.3.113:5153
 141.195.140.141:23576

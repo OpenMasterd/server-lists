@@ -1,10 +1,10 @@
 # Server address list for FlatOut 2 (PC) (flatout2pc)
-# Last fetch (UTC): 2026-12-01T00:26:20Z
+# Last fetch (UTC): 2026-12-02T09:33:13Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 43
+# Active servers found: 44
 # Sources:
 #   - cache: 43 found
-#   - gamespy1://master.openspy.net:28900: 0 found
+#   - gamespy1://master.openspy.net:28900: 1 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -13,6 +13,7 @@
 37.214.70.151:4801
 37.215.34.4:4040
 45.85.105.207:23756
+45.85.105.211:23756
 45.85.105.218:23756
 46.135.57.198:6775
 46.242.15.199:10328
