@@ -1,10 +1,10 @@
 # Server address list for Saint's Row 2 (PC) (srow2pc)
-# Last fetch (UTC): 2026-12-02T09:33:13Z
+# Last fetch (UTC): 2026-12-03T13:56:02Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 0
-# Active servers found: 119
+# Active servers found: 120
 # Sources:
-#   - cache: 117 found
-#   - gamespy1://master.openspy.net:28900: 3 found
+#   - cache: 119 found
+#   - gamespy1://master.openspy.net:28900: 1 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -31,6 +31,7 @@
 62.201.255.59:55851
 62.201.255.59:55911
 62.238.208.45:6600
+65.181.23.105:21959
 67.161.144.251:6600
 67.189.131.128:6600
 68.2.189.192:6600
