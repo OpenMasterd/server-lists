@@ -1,10 +1,10 @@
 # Server address list for Star Trek: Bridge Commander (bcommander)
-# Last fetch (UTC): 2026-12-03T13:56:02Z
+# Last fetch (UTC): 2026-12-04T19:56:15Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 22101
 # Active servers found: 8
 # Sources:
-#   - cache: 7 found
-#   - gamespy1://master.openspy.net:28900: 4 found
+#   - cache: 8 found
+#   - gamespy1://master.openspy.net:28900: 3 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #

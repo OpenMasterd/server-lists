@@ -1,16 +1,17 @@
 # Server address list for F1 1999-2000 Compilation (f1comp)
-# Last fetch (UTC): 2026-12-03T13:56:02Z
+# Last fetch (UTC): 2026-12-04T19:56:15Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 14
+# Active servers found: 15
 # Sources:
 #   - cache: 14 found
-#   - gamespy1://master.openspy.net:28900: 0 found
+#   - gamespy1://master.openspy.net:28900: 2 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
 37.188.232.103:34297
 45.230.128.180:34297
 46.107.99.44:34297
+62.204.243.70:34297
 84.246.166.111:34297
 86.12.109.132:34297
 91.127.45.148:34297
