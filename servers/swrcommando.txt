@@ -1,7 +1,7 @@
 # Server address list for Star Wars Republic Commando (swrcommando)
-# Last fetch (UTC): 2026-12-04T19:56:15Z
+# Last fetch (UTC): 2026-12-05T19:35:52Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 62
+# Active servers found: 72
 # Sources:
 #   - cache: 62 found
 #   - gamespy1://master.openspy.net:28900: 11 found
@@ -69,4 +69,14 @@
 71.105.219.47:11145
 71.105.219.47:11146
 71.105.219.47:11147
+71.125.63.59:11138
+71.125.63.59:11139
+71.125.63.59:11140
+71.125.63.59:11141
+71.125.63.59:11142
+71.125.63.59:11143
+71.125.63.59:11144
+71.125.63.59:11145
+71.125.63.59:11146
+71.125.63.59:11147
 74.91.119.144:11138
