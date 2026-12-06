@@ -1,13 +1,15 @@
 # Server address list for Chaser (chaser)
-# Last fetch (UTC): 2026-12-05T19:35:52Z
+# Last fetch (UTC): 2026-12-06T19:32:48Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 4
+# Active servers found: 6
 # Sources:
 #   - cache: 4 found
-#   - gamespy1://master.openspy.net:28900: 2 found
+#   - gamespy1://master.openspy.net:28900: 4 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
+79.219.135.162:3000
+79.219.135.162:3001
 79.219.141.196:3004
 79.219.141.196:3005
 165.232.113.170:3002
