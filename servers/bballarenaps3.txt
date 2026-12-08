@@ -1,14 +1,15 @@
 # Server address list for Supersonic Acrobatic Rocket-Powered BattleCars: BattleBall Arena (bballarenaps3)
-# Last fetch (UTC): 2026-12-06T19:32:48Z
+# Last fetch (UTC): 2026-12-08T00:51:55Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 12
+# Active servers found: 13
 # Sources:
 #   - cache: 12 found
-#   - gamespy1://master.openspy.net:28900: 0 found
+#   - gamespy1://master.openspy.net:28900: 1 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
 45.166.166.89:42391
+82.86.109.116:6501
 92.44.21.9:6501
 168.121.36.113:6502
 181.46.48.63:6501

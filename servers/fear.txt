@@ -1,10 +1,10 @@
 # Server address list for FEAR: First Encounter Assault Recon (fear)
-# Last fetch (UTC): 2026-12-06T19:32:48Z
+# Last fetch (UTC): 2026-12-08T00:51:55Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 7
+# Active servers found: 8
 # Sources:
 #   - cache: 7 found
-#   - gamespy1://master.openspy.net:28900: 4 found
+#   - gamespy1://master.openspy.net:28900: 5 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -15,3 +15,4 @@
 167.172.30.113:27888
 176.223.137.45:27889
 206.223.149.104:27888
+212.104.94.230:27888

@@ -1,9 +1,9 @@
 # Server address list for Star Trek: Voyager - Elite Force (eliteforce)
-# Last fetch (UTC): 2026-12-06T19:32:48Z
+# Last fetch (UTC): 2026-12-08T00:51:55Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27960
-# Active servers found: 134
+# Active servers found: 137
 # Sources:
-#   - cache: 131 found
+#   - cache: 134 found
 #   - quake3://efmaster.tjps.eu:27953: 27 found
 #   - quake3://master.stef1.daggolin.de:27953: 29 found
 #   - quake3://master.stvef.org:27953: 26 found
@@ -71,6 +71,9 @@
 78.48.191.214:27961
 78.48.191.214:27962
 78.48.191.214:27963
+78.48.204.218:27961
+78.48.204.218:27962
+78.48.204.218:27963
 78.48.224.55:27961
 78.48.224.55:27962
 78.48.224.55:27963

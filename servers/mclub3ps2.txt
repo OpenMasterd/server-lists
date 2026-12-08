@@ -1,10 +1,10 @@
 # Server address list for Midnight Club 3 DUB Edition (PS2) (mclub3ps2)
-# Last fetch (UTC): 2026-12-06T19:32:48Z
+# Last fetch (UTC): 2026-12-08T00:51:55Z
 # Category: Console | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 15
 # Sources:
 #   - cache: 15 found
-#   - gamespy1://master.openspy.net:28900: 1 found
+#   - gamespy1://master.openspy.net:28900: 0 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
