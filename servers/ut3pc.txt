@@ -1,10 +1,10 @@
 # Server address list for Unreal Tournament 3 (PC) (ut3pc)
-# Last fetch (UTC): 2026-12-08T00:51:55Z
+# Last fetch (UTC): 2026-12-08T22:40:09Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 63
+# Active servers found: 65
 # Sources:
-#   - cache: 58 found
-#   - gamespy1://master.openspy.net:28900: 40 found
+#   - cache: 63 found
+#   - gamespy1://master.openspy.net:28900: 41 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -44,6 +44,7 @@
 84.73.118.131:6500
 85.67.120.41:42568
 86.131.222.58:6500
+86.158.129.34:6500
 89.163.193.171:6500
 91.227.163.62:6500
 92.27.144.123:6500
@@ -62,6 +63,7 @@
 185.180.2.20:28190
 188.212.103.75:6500
 191.101.51.104:6613
+193.36.224.135:6500
 194.226.154.130:6500
 194.226.154.130:6501
 194.226.154.130:6502

@@ -1,5 +1,5 @@
 # Server address list for Clive Barker's Undying (undying)
-# Last fetch (UTC): 2026-12-08T00:51:55Z
+# Last fetch (UTC): 2026-12-08T22:40:09Z
 # Category: Unreal Engine | Protocol: unreal | Default Port: 7778
 # Active servers found: 6
 # Sources:

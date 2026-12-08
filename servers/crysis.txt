@@ -1,10 +1,10 @@
 # Server address list for Crysis (PC) (crysis)
-# Last fetch (UTC): 2026-12-08T00:51:55Z
+# Last fetch (UTC): 2026-12-08T22:40:09Z
 # Category: GameSpy PC Classic | Protocol: gamespy2 | Default Port: 6500
-# Active servers found: 8
+# Active servers found: 9
 # Sources:
 #   - cache: 8 found
-#   - gamespy2://master.openspy.net:28900: 2 found
+#   - gamespy2://master.openspy.net:28900: 4 found
 #   - gamespy2://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -12,6 +12,7 @@
 76.146.66.88:29910
 76.146.66.88:64087
 152.89.23.219:64087
+152.89.23.219:64090
 159.26.103.54:39501
 159.26.103.137:62627
 185.237.206.121:16292

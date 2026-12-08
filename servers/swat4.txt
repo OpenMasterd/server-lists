@@ -1,10 +1,10 @@
 # Server address list for SWAT 4 (swat4)
-# Last fetch (UTC): 2026-12-08T00:51:55Z
+# Last fetch (UTC): 2026-12-08T22:40:09Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 134
 # Sources:
-#   - cache: 132 found
-#   - gamespy1://master.openspy.net:28900: 50 found
+#   - cache: 134 found
+#   - gamespy1://master.openspy.net:28900: 48 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #

@@ -1,13 +1,14 @@
 # Server address list for Legends of Might and Magic (legendsmm)
-# Last fetch (UTC): 2026-12-08T00:51:55Z
+# Last fetch (UTC): 2026-12-08T22:40:09Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 3
+# Active servers found: 4
 # Sources:
 #   - cache: 3 found
-#   - gamespy1://master.openspy.net:28900: 3 found
+#   - gamespy1://master.openspy.net:28900: 4 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
 24.12.73.150:29801
+72.183.243.104:29801
 86.21.24.167:29801
 107.12.14.31:29801
