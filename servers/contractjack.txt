@@ -1,13 +1,14 @@
 # Server address list for Contract J.A.C.K. (contractjack)
-# Last fetch (UTC): 2026-12-08T22:40:09Z
+# Last fetch (UTC): 2026-12-10T01:49:08Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 6
+# Active servers found: 7
 # Sources:
 #   - cache: 6 found
 #   - gamespy1://master.openspy.net:28900: 3 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
+46.142.134.79:37010
 80.203.73.162:27897
 161.13.67.3:61146
 161.13.67.3:61169

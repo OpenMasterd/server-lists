@@ -1,9 +1,9 @@
 # Server address list for Gore Special Edition (gorese)
-# Last fetch (UTC): 2026-12-08T22:40:09Z
+# Last fetch (UTC): 2026-12-10T01:49:08Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 5
 # Sources:
-#   - cache: 3 found
+#   - cache: 5 found
 #   - gamespy1://master.openspy.net:28900: 3 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port

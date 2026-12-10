@@ -1,10 +1,10 @@
 # Server address list for James Bond: Nightfire (jbnightfire)
-# Last fetch (UTC): 2026-12-08T22:40:09Z
+# Last fetch (UTC): 2026-12-10T01:49:08Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 22
+# Active servers found: 23
 # Sources:
 #   - cache: 22 found
-#   - gamespy1://master.openspy.net:28900: 11 found
+#   - gamespy1://master.openspy.net:28900: 12 found
 #   - gamespy1://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -14,6 +14,7 @@
 45.235.29.118:6550
 77.49.158.4:6550
 78.29.172.233:6550
+80.114.51.240:6550
 87.52.110.252:6550
 94.229.17.178:6550
 104.148.183.178:6552

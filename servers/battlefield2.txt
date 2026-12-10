@@ -1,10 +1,10 @@
 # Server address list for Battlefield 2: Special Forces (battlefield2)
-# Last fetch (UTC): 2026-12-08T22:40:09Z
+# Last fetch (UTC): 2026-12-10T01:49:08Z
 # Category: EA / DICE | Protocol: gamespy2 | Default Port: 6500
-# Active servers found: 143
+# Active servers found: 144
 # Sources:
-#   - cache: 137 found
-#   - gamespy2://master.openspy.net:28900: 131 found
+#   - cache: 143 found
+#   - gamespy2://master.openspy.net:28900: 126 found
 #   - gamespy2://master.333networks.com:28900: 0 found
 # Format: ip:port
 #
@@ -146,6 +146,7 @@
 185.203.133.2:29900
 190.47.213.144:29900
 195.222.33.223:29900
+200.81.49.69:16429
 202.61.196.80:29900
 202.61.196.80:29902
 207.246.102.219:29900

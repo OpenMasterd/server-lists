@@ -1,5 +1,5 @@
 # Server address list for Conflict: Global Storm PS2 (conflictsops2)
-# Last fetch (UTC): 2026-12-08T22:40:09Z
+# Last fetch (UTC): 2026-12-10T01:49:08Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 6
 # Sources:
