@@ -1,11 +1,12 @@
 # Server address list for Serious Sam: The Second Encounter (serioussamse)
-# Last fetch (UTC): 2026-12-10T01:49:08Z
+# Last fetch (UTC): 2026-12-11T04:50:41Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 328
+# Active servers found: 330
 # Sources:
-#   - cache: 326 found
-#   - gamespy1://master.openspy.net:28900: 1 found
-#   - gamespy1://master.333networks.com:28900: 70 found
+#   - cache: 328 found
+#   - gamespy1://master.333networks.com:28900: 69 found
+# Master connection issues (cached entries preserved):
+#   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
 #
 2.57.207.2:25601
@@ -224,6 +225,7 @@
 116.202.216.176:28535
 116.202.216.176:28555
 116.202.216.176:28563
+131.108.140.97:25601
 136.169.148.102:25605
 136.169.148.102:25607
 136.169.148.102:25611
@@ -304,6 +306,7 @@
 185.34.241.89:25601
 185.81.141.158:25601
 185.92.139.144:25601
+185.147.100.189:25601
 185.187.131.150:25601
 185.187.131.192:25601
 185.187.192.108:25601

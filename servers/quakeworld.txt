@@ -1,13 +1,13 @@
 # Server address list for Quakeworld (quakeworld)
-# Last fetch (UTC): 2026-12-10T01:49:08Z
+# Last fetch (UTC): 2026-12-11T04:50:41Z
 # Category: idTech / Quake | Protocol: quakeworld | Default Port: 6500
-# Active servers found: 1205
+# Active servers found: 1212
 # Sources:
 #   - cache: 1205 found
+#   - quakeworld://qwmaster.fodquake.net:27000: 621 found
+#   - quakeworld://master.quakeworld.nu:27000: 304 found
 # Master connection issues (cached entries preserved):
 #   - quakeworld://master.quakeservers.net:27000: no response from master
-#   - quakeworld://qwmaster.fodquake.net:27000: no response from master
-#   - quakeworld://master.quakeworld.nu:27000: no response from master
 # Format: ip:port
 #
 2.27.112.107:27500
@@ -377,6 +377,7 @@
 78.72.109.73:27511
 78.72.109.73:28000
 78.72.109.73:30000
+78.92.193.183:27500
 78.92.196.167:27500
 78.92.196.167:28000
 78.92.196.167:30000
@@ -505,6 +506,10 @@
 83.243.73.194:27504
 83.243.73.194:28000
 84.66.148.0:27500
+84.154.179.10:27500
+84.154.179.10:27501
+84.154.179.10:27502
+84.154.179.10:30000
 84.172.195.56:27500
 85.28.131.207:27500
 85.28.131.207:27501
@@ -570,6 +575,7 @@
 92.126.216.86:30000
 92.155.246.130:53057
 92.212.229.46:27500
+92.255.180.121:30000
 93.198.176.242:27500
 93.198.176.242:27501
 93.198.176.242:27502
@@ -1211,6 +1217,7 @@
 213.183.63.213:28501
 213.183.63.213:30000
 213.239.216.253:27500
+216.128.174.165:28570
 216.249.103.87:26000
 217.94.224.17:27500
 217.118.203.198:27500

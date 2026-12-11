@@ -1,11 +1,12 @@
 # Server address list for Tony Hawk's American Wasteland (PC) (thawpc)
-# Last fetch (UTC): 2026-12-10T01:49:08Z
+# Last fetch (UTC): 2026-12-11T04:50:41Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 0
 # Active servers found: 1
 # Sources:
 #   - cache: 1 found
-#   - gamespy1://master.openspy.net:28900: 0 found
 #   - gamespy1://master.333networks.com:28900: 0 found
+# Master connection issues (cached entries preserved):
+#   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
 #
 188.33.204.63:29078
