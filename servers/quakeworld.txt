@@ -1,13 +1,13 @@
 # Server address list for Quakeworld (quakeworld)
-# Last fetch (UTC): 2026-12-11T04:50:41Z
+# Last fetch (UTC): 2026-12-12T04:37:01Z
 # Category: idTech / Quake | Protocol: quakeworld | Default Port: 6500
 # Active servers found: 1212
 # Sources:
-#   - cache: 1205 found
-#   - quakeworld://qwmaster.fodquake.net:27000: 621 found
-#   - quakeworld://master.quakeworld.nu:27000: 304 found
+#   - cache: 1212 found
 # Master connection issues (cached entries preserved):
 #   - quakeworld://master.quakeservers.net:27000: no response from master
+#   - quakeworld://qwmaster.fodquake.net:27000: no response from master
+#   - quakeworld://master.quakeworld.nu:27000: no response from master
 # Format: ip:port
 #
 2.27.112.107:27500

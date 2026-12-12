@@ -1,10 +1,10 @@
 # Server address list for Unreal (unreal)
-# Last fetch (UTC): 2026-12-11T04:50:41Z
+# Last fetch (UTC): 2026-12-12T04:37:01Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 7778
-# Active servers found: 280
+# Active servers found: 284
 # Sources:
-#   - cache: 276 found
-#   - gamespy1://master.333networks.com:28900: 84 found
+#   - cache: 280 found
+#   - gamespy1://master.333networks.com:28900: 85 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
@@ -88,6 +88,9 @@
 46.142.85.65:22222
 46.142.85.65:25555
 46.142.85.65:27777
+46.142.85.68:22222
+46.142.85.68:25555
+46.142.85.68:27777
 46.142.85.72:22222
 46.142.85.72:25555
 46.142.85.72:27777
@@ -194,6 +197,7 @@
 92.116.11.143:7777
 92.116.12.103:7777
 92.116.12.215:7777
+92.116.13.175:7777
 92.116.14.182:7777
 92.116.15.111:7777
 92.222.243.147:7784
