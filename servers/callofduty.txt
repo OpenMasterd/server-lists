@@ -1,10 +1,10 @@
 # Server address list for Call of Duty (callofduty)
-# Last fetch (UTC): 2026-12-13T03:23:18Z
+# Last fetch (UTC): 2026-12-14T02:42:35Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 6500
-# Active servers found: 848
+# Active servers found: 849
 # Sources:
-#   - cache: 842 found
-#   - quake3://codmaster.activision.com:20510: 71 found
+#   - cache: 848 found
+#   - quake3://codmaster.activision.com:20510: 66 found
 # Format: ip:port
 #
 5.38.198.234:28960
@@ -74,6 +74,7 @@
 78.46.76.145:38982
 78.46.76.145:44443
 78.46.76.145:45223
+78.46.76.145:45443
 78.46.76.145:46656
 78.46.76.145:47184
 78.46.76.145:50002
