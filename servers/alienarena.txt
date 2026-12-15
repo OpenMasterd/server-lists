@@ -1,13 +1,14 @@
 # Server address list for Alien Arena (alienarena)
-# Last fetch (UTC): 2026-12-14T02:42:35Z
+# Last fetch (UTC): 2026-12-15T08:59:32Z
 # Category: idTech / Quake | Protocol: quake2 | Default Port: 27900
-# Active servers found: 46
+# Active servers found: 47
 # Sources:
 #   - cache: 46 found
-#   - quake2://master.alienarena.org:27900: 19 found
-#   - quake2://master2.alienarena.org:27900: 19 found
+#   - quake2://master.alienarena.org:27900: 20 found
+#   - quake2://master2.alienarena.org:27900: 20 found
 # Format: ip:port
 #
+5.175.223.94:27000
 15.204.118.138:27910
 24.180.214.123:27910
 34.231.125.220:27902

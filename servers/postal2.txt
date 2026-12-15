@@ -1,10 +1,10 @@
 # Server address list for Postal 2 (postal2)
-# Last fetch (UTC): 2026-12-14T02:42:35Z
+# Last fetch (UTC): 2026-12-15T08:59:32Z
 # Category: Unreal Engine | Protocol: unreal | Default Port: 6500
-# Active servers found: 970
+# Active servers found: 973
 # Sources:
-#   - cache: 946 found
-#   - unreal://master.333networks.com:28900: 27 found
+#   - cache: 970 found
+#   - unreal://master.333networks.com:28900: 6 found
 # Master connection issues (cached entries preserved):
 #   - unreal://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
@@ -715,6 +715,9 @@
 178.72.79.247:7780
 178.72.79.247:7782
 178.72.79.247:7784
+178.75.54.7:7778
+178.75.54.7:7780
+178.75.54.7:7782
 178.76.226.224:7778
 178.76.226.224:7782
 178.121.6.231:7778
