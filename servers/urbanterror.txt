@@ -1,11 +1,10 @@
 # Server address list for Urban Terror (urbanterror)
-# Last fetch (UTC): 2026-12-16T05:17:07Z
+# Last fetch (UTC): 2026-12-16T20:28:09Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27900
-# Active servers found: 1248
+# Active servers found: 1251
 # Sources:
 #   - cache: 1248 found
-# Master connection issues (cached entries preserved):
-#   - quake3://master.urbanterror.info:27900: no response from master
+#   - quake3://master.urbanterror.info:27900: 115 found
 # Format: ip:port
 #
 2.31.85.232:27961
@@ -186,6 +185,7 @@
 74.244.147.210:6209
 74.244.147.210:8547
 74.244.147.210:61428
+74.244.147.233:40022
 74.244.221.65:6755
 74.244.221.65:22295
 74.244.221.65:29278
@@ -448,6 +448,7 @@
 89.244.87.33:18378
 89.244.87.36:10787
 89.244.87.40:5414
+89.244.87.40:9190
 89.244.87.44:1265
 89.244.87.44:3965
 89.244.87.45:13497
@@ -467,6 +468,7 @@
 91.132.222.79:27960
 91.132.223.42:27960
 91.132.223.205:27960
+91.132.223.243:27960
 91.176.73.114:27960
 91.216.79.242:27960
 92.154.110.249:35568
