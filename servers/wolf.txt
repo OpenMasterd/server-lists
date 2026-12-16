@@ -1,10 +1,10 @@
 # Server address list for Return to Castle Wolfenstein (wolf)
-# Last fetch (UTC): 2026-12-15T08:59:32Z
+# Last fetch (UTC): 2026-12-16T05:17:07Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27960
-# Active servers found: 415
+# Active servers found: 420
 # Sources:
-#   - cache: 411 found
-#   - quake3://wolfmaster.idsoftware.com:27950: 77 found
+#   - cache: 415 found
+#   - quake3://wolfmaster.idsoftware.com:27950: 80 found
 # Format: ip:port
 #
 5.252.102.102:27960
@@ -95,6 +95,9 @@
 64.176.28.243:27962
 65.75.201.60:27960
 65.109.238.95:27980
+66.228.57.151:9954
+66.228.57.151:26488
+66.228.57.151:27960
 74.91.116.89:27960
 74.91.119.214:27960
 74.91.123.213:1337
@@ -276,10 +279,12 @@
 82.196.100.250:27970
 84.84.15.135:1024
 84.84.15.135:1025
+84.84.15.135:1026
 84.84.15.135:1032
 84.84.15.135:1033
 84.84.15.135:27962
 85.190.105.229:27961
+87.162.33.98:27962
 87.162.34.177:27961
 87.162.35.48:27962
 87.162.35.183:27961
