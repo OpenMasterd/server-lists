@@ -1,10 +1,10 @@
 # Server address list for Smokin' Guns (smokinguns)
-# Last fetch (UTC): 2026-12-16T20:28:09Z
+# Last fetch (UTC): 2026-12-17T17:22:27Z
 # Category: GameSpy PC Classic | Protocol: quake3 | Default Port: 27950
-# Active servers found: 11
+# Active servers found: 12
 # Sources:
 #   - cache: 11 found
-#   - quake3://master.smokin-guns.org:27950: 9 found
+#   - quake3://master.smokin-guns.org:27950: 10 found
 # Format: ip:port
 #
 82.66.34.87:27970
@@ -12,6 +12,7 @@
 82.165.163.95:27962
 82.165.163.95:27968
 82.165.163.95:27969
+82.165.163.95:27970
 91.98.47.59:27960
 161.97.89.117:27960
 162.19.66.146:27970

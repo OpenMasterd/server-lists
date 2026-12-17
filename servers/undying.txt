@@ -1,15 +1,16 @@
 # Server address list for Clive Barker's Undying (undying)
-# Last fetch (UTC): 2026-12-16T20:28:09Z
+# Last fetch (UTC): 2026-12-17T17:22:27Z
 # Category: Unreal Engine | Protocol: unreal | Default Port: 7778
-# Active servers found: 8
+# Active servers found: 9
 # Sources:
 #   - cache: 8 found
-#   - unreal://master.333networks.com:28900: 2 found
+#   - unreal://master.333networks.com:28900: 3 found
 # Master connection issues (cached entries preserved):
 #   - unreal://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
 #
 31.40.212.53:12231
+78.80.104.148:7778
 89.221.226.41:7778
 130.94.107.249:12231
 143.95.2.113:12231
