@@ -1,10 +1,10 @@
 # Server address list for Tremulous (tremulous)
-# Last fetch (UTC): 2026-12-17T17:22:27Z
+# Last fetch (UTC): 2026-12-18T16:57:55Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 30710
 # Active servers found: 14
 # Sources:
 #   - cache: 14 found
-#   - quake3://master.tremulous.net:30700: 8 found
+#   - quake3://master.tremulous.net:30700: 7 found
 # Format: ip:port
 #
 66.94.98.116:30720

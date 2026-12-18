@@ -1,9 +1,9 @@
 # Server address list for Global Operations (globalops)
-# Last fetch (UTC): 2026-12-17T17:22:27Z
+# Last fetch (UTC): 2026-12-18T16:57:55Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 55
+# Active servers found: 56
 # Sources:
-#   - cache: 54 found
+#   - cache: 55 found
 #   - gamespy1://master.333networks.com:28900: 4 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
@@ -15,6 +15,7 @@
 75.172.92.73:28672
 84.156.96.6:28672
 84.156.96.241:28672
+84.156.97.92:28672
 84.156.100.107:28672
 84.156.100.224:28672
 84.156.103.21:28672

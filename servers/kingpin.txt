@@ -1,21 +1,21 @@
 # Server address list for Kingpin: Life of Crime (kingpin)
-# Last fetch (UTC): 2026-12-17T17:22:27Z
+# Last fetch (UTC): 2026-12-18T16:57:55Z
 # Category: idTech / Quake | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 147
+# Active servers found: 153
 # Sources:
 #   - cache: 147 found
-#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 36 found
-#   - q2udp://master.hambloch.com:27900: 37 found
+#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 37 found
+#   - q2udp://master.hambloch.com:27900: 38 found
 #   - q2udp://master.shavargo.com:27900: 4 found
-#   - gamespy1://master.kingpin.info:28900: 37 found
-#   - gamespy1://master1.kingpin.info:28900: 31 found
-#   - gamespy1://master2.kingpin.info:28900: 31 found
+#   - gamespy1://master.kingpin.info:28900: 38 found
+#   - gamespy1://master1.kingpin.info:28900: 32 found
+#   - gamespy1://master2.kingpin.info:28900: 32 found
+#   - gamespy1://master3.kingpin.info:28900: 32 found
 #   - gamespy1://master4.kingpin.info:28900: 4 found
-#   - gamespy1://master.errorist.eu:28900: 31 found
-#   - gamespy1://master.333networks.com:28900: 31 found
-#   - gamespy1://master.frag-net.com:28900: 31 found
+#   - gamespy1://master.errorist.eu:28900: 32 found
+#   - gamespy1://master.333networks.com:28900: 32 found
+#   - gamespy1://master.frag-net.com:28900: 32 found
 # Master connection issues (cached entries preserved):
-#   - gamespy1://master3.kingpin.info:28900: no secure challenge: b''
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
 #
@@ -65,6 +65,10 @@
 91.20.119.11:31512
 91.20.119.11:31520
 91.20.119.11:31522
+91.20.120.186:31510
+91.20.120.186:31512
+91.20.120.186:31520
+91.20.120.186:31522
 91.20.122.247:31510
 91.20.122.247:31512
 91.20.122.247:31520
@@ -137,12 +141,14 @@
 150.107.201.184:31532
 150.107.201.184:31533
 150.107.201.184:31534
+150.107.201.184:31536
 150.107.201.184:31537
 150.107.201.184:31539
 150.107.201.184:31541
 150.107.201.184:31542
 150.107.201.184:31543
 150.107.201.184:31544
+150.107.201.184:31546
 150.107.201.184:31547
 150.107.201.184:31549
 163.245.220.116:31511
