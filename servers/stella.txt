@@ -1,5 +1,5 @@
 # Server address list for Battlefield 2142 (correct gamekey) (stella)
-# Last fetch (UTC): 2026-12-18T16:57:55Z
+# Last fetch (UTC): 2026-12-19T16:05:31Z
 # Category: EA / DICE | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 26
 # Sources:
