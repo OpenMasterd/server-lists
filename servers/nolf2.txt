@@ -1,10 +1,10 @@
 # Server address list for No One Lives Forever 2 (nolf2)
-# Last fetch (UTC): 2026-12-20T16:22:18Z
+# Last fetch (UTC): 2026-12-21T20:29:38Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 11
 # Sources:
 #   - cache: 11 found
-#   - gamespy1://master.333networks.com:28900: 0 found
+#   - gamespy1://master.333networks.com:28900: 2 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port

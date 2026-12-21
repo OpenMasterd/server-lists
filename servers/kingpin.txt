@@ -1,21 +1,21 @@
 # Server address list for Kingpin: Life of Crime (kingpin)
-# Last fetch (UTC): 2026-12-20T16:22:18Z
+# Last fetch (UTC): 2026-12-21T20:29:38Z
 # Category: idTech / Quake | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 157
+# Active servers found: 158
 # Sources:
-#   - cache: 153 found
-#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 38 found
-#   - q2udp://master.hambloch.com:27900: 40 found
+#   - cache: 157 found
 #   - q2udp://master.shavargo.com:27900: 4 found
-#   - gamespy1://master.kingpin.info:28900: 40 found
-#   - gamespy1://master1.kingpin.info:28900: 33 found
-#   - gamespy1://master2.kingpin.info:28900: 33 found
-#   - gamespy1://master3.kingpin.info:28900: 33 found
+#   - gamespy1://master1.kingpin.info:28900: 34 found
+#   - gamespy1://master2.kingpin.info:28900: 34 found
 #   - gamespy1://master4.kingpin.info:28900: 4 found
-#   - gamespy1://master.errorist.eu:28900: 33 found
-#   - gamespy1://master.333networks.com:28900: 33 found
-#   - gamespy1://master.frag-net.com:28900: 33 found
+#   - gamespy1://master.errorist.eu:28900: 34 found
+#   - gamespy1://master.333networks.com:28900: 34 found
 # Master connection issues (cached entries preserved):
+#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: <urlopen error timed out>
+#   - q2udp://master.hambloch.com:27900: no response from master
+#   - gamespy1://master.kingpin.info:28900: timed out
+#   - gamespy1://master3.kingpin.info:28900: [Errno 111] Connection refused
+#   - gamespy1://master.frag-net.com:28900: [Errno 111] Connection refused
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
 #
@@ -129,6 +129,7 @@
 150.107.201.184:31513
 150.107.201.184:31514
 150.107.201.184:31515
+150.107.201.184:31516
 150.107.201.184:31517
 150.107.201.184:31518
 150.107.201.184:31520
