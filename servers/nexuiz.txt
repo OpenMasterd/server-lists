@@ -1,5 +1,5 @@
 # Server address list for Nexuiz (nexuiz)
-# Last fetch (UTC): 2026-12-21T20:29:38Z
+# Last fetch (UTC): 2026-12-22T18:23:10Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27777
 # Active servers found: 37
 # Sources:

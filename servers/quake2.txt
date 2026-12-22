@@ -1,10 +1,10 @@
 # Server address list for Quake II (quake2)
-# Last fetch (UTC): 2026-12-21T20:29:38Z
+# Last fetch (UTC): 2026-12-22T18:23:10Z
 # Category: idTech / Quake | Protocol: quake2 | Default Port: 27910
-# Active servers found: 521
+# Active servers found: 525
 # Sources:
-#   - cache: 520 found
-#   - quake2://master.maraakate.org:27900: 402 found
+#   - cache: 521 found
+#   - quake2://master.maraakate.org:27900: 409 found
 # Master connection issues (cached entries preserved):
 #   - quake2://master.quakeservers.net:27900: no response from master
 # Format: ip:port
@@ -264,6 +264,7 @@
 80.211.195.199:27910
 81.198.171.149:27910
 83.137.145.46:27910
+83.168.68.10:27911
 84.74.141.117:27910
 84.74.141.117:27911
 84.74.141.117:27912
@@ -291,6 +292,8 @@
 92.119.90.204:27910
 92.205.27.73:27910
 92.205.27.73:27911
+93.88.77.134:27910
+93.88.77.134:27920
 94.23.249.185:27910
 94.23.249.185:27911
 94.177.230.167:27910
@@ -335,6 +338,7 @@
 99.88.135.136:27926
 99.88.135.136:27930
 99.88.135.136:27931
+99.243.22.149:27912
 99.255.16.165:27910
 103.37.71.183:27910
 103.37.71.183:27911
