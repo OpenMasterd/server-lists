@@ -1,20 +1,20 @@
 # Server address list for Kingpin: Life of Crime (kingpin)
-# Last fetch (UTC): 2026-12-24T17:57:53Z
+# Last fetch (UTC): 2026-12-25T17:58:48Z
 # Category: idTech / Quake | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 165
 # Sources:
-#   - cache: 163 found
-#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 40 found
-#   - q2udp://master.hambloch.com:27900: 42 found
+#   - cache: 165 found
+#   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 39 found
+#   - q2udp://master.hambloch.com:27900: 41 found
 #   - q2udp://master.shavargo.com:27900: 4 found
-#   - gamespy1://master.kingpin.info:28900: 42 found
-#   - gamespy1://master1.kingpin.info:28900: 35 found
-#   - gamespy1://master2.kingpin.info:28900: 35 found
-#   - gamespy1://master3.kingpin.info:28900: 35 found
+#   - gamespy1://master.kingpin.info:28900: 41 found
+#   - gamespy1://master1.kingpin.info:28900: 34 found
+#   - gamespy1://master2.kingpin.info:28900: 34 found
+#   - gamespy1://master3.kingpin.info:28900: 34 found
 #   - gamespy1://master4.kingpin.info:28900: 4 found
-#   - gamespy1://master.errorist.eu:28900: 35 found
-#   - gamespy1://master.333networks.com:28900: 35 found
-#   - gamespy1://master.frag-net.com:28900: 35 found
+#   - gamespy1://master.errorist.eu:28900: 34 found
+#   - gamespy1://master.333networks.com:28900: 34 found
+#   - gamespy1://master.frag-net.com:28900: 34 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port

@@ -1,10 +1,10 @@
 # Server address list for Rune Demo (rune)
-# Last fetch (UTC): 2026-12-24T17:57:53Z
+# Last fetch (UTC): 2026-12-25T17:58:48Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 83
+# Active servers found: 101
 # Sources:
 #   - cache: 83 found
-#   - gamespy1://master.333networks.com:28900: 32 found
+#   - gamespy1://master.333networks.com:28900: 51 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
@@ -34,6 +34,24 @@
 9.139.7.221:7830
 9.139.7.221:7840
 48.102.3.188:7777
+48.102.3.188:7930
+48.102.3.188:7934
+48.102.3.188:7938
+48.102.3.188:7940
+48.102.3.188:7942
+48.102.3.188:7944
+48.102.3.188:7948
+48.102.3.188:7952
+48.102.3.188:7956
+48.102.3.188:7960
+48.102.3.188:7970
+48.102.3.188:7974
+48.102.3.188:7978
+48.102.3.188:7982
+48.102.3.188:8000
+48.102.3.188:8004
+48.102.3.188:8008
+48.102.3.188:8012
 51.81.48.8:7710
 51.81.48.8:7720
 51.81.48.8:7730

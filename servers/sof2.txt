@@ -1,9 +1,9 @@
 # Server address list for Soldier of Fortune II: Double Helix (sof2)
-# Last fetch (UTC): 2026-12-24T17:57:53Z
+# Last fetch (UTC): 2026-12-25T17:58:48Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 20100
-# Active servers found: 168
+# Active servers found: 169
 # Sources:
-#   - cache: 167 found
+#   - cache: 168 found
 #   - quake3://master.1fxmod.org:20110: 56 found
 # Format: ip:port
 #
@@ -146,6 +146,7 @@
 186.49.163.156:20100
 186.49.166.91:20100
 186.49.172.113:20100
+186.49.185.183:20100
 186.49.203.248:20100
 186.49.204.115:20100
 186.52.107.11:20100
