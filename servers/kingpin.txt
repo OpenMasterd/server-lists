@@ -1,9 +1,9 @@
 # Server address list for Kingpin: Life of Crime (kingpin)
-# Last fetch (UTC): 2026-12-26T17:00:32Z
+# Last fetch (UTC): 2026-12-27T17:32:00Z
 # Category: idTech / Quake | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 169
 # Sources:
-#   - cache: 165 found
+#   - cache: 169 found
 #   - http://hambloch.com/kingpin/servers_active.php?gameport=1: 40 found
 #   - q2udp://master.hambloch.com:27900: 42 found
 #   - q2udp://master.shavargo.com:27900: 4 found
