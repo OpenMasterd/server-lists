@@ -1,10 +1,10 @@
 # Server address list for Nerf Arena Blast (nerfarena)
-# Last fetch (UTC): 2026-12-27T17:32:00Z
+# Last fetch (UTC): 2026-12-28T21:44:30Z
 # Category: Unreal Engine | Protocol: unreal | Default Port: 6500
 # Active servers found: 2
 # Sources:
-#   - cache: 1 found
-#   - unreal://master.333networks.com:28900: 1 found
+#   - cache: 2 found
+#   - unreal://master.333networks.com:28900: 0 found
 # Master connection issues (cached entries preserved):
 #   - unreal://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port

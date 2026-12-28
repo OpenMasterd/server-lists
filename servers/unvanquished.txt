@@ -1,17 +1,18 @@
 # Server address list for Unvanquished (unvanquished)
-# Last fetch (UTC): 2026-12-27T17:32:00Z
+# Last fetch (UTC): 2026-12-28T21:44:30Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27960
-# Active servers found: 20
+# Active servers found: 21
 # Sources:
 #   - cache: 20 found
-#   - quake3://master.unvanquished.net:27950: 17 found
-#   - quake3://master2.unvanquished.net:27950: 17 found
+#   - quake3://master.unvanquished.net:27950: 18 found
+#   - quake3://master2.unvanquished.net:27950: 18 found
 # Format: ip:port
 #
 5.45.96.153:23235
 5.45.96.153:27962
 5.189.186.80:27960
 51.178.51.166:27970
+51.178.51.166:27972
 62.210.163.155:27960
 78.193.252.35:27960
 78.193.252.35:27961

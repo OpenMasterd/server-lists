@@ -1,5 +1,5 @@
 # Server address list for Sniper Elite (PC) (sniperelpc)
-# Last fetch (UTC): 2026-12-27T17:32:00Z
+# Last fetch (UTC): 2026-12-28T21:44:30Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
 # Active servers found: 1
 # Sources:
