@@ -1,10 +1,10 @@
 # Server address list for Battlefield 1942: Secret Weapons of WW2 (bfield1942)
-# Last fetch (UTC): 2026-12-28T21:44:30Z
+# Last fetch (UTC): 2026-12-29T19:17:05Z
 # Category: EA / DICE | Protocol: gamespy1 | Default Port: 23000
 # Active servers found: 107
 # Sources:
-#   - cache: 106 found
-#   - gamespy1://master.333networks.com:28900: 1 found
+#   - cache: 107 found
+#   - gamespy1://master.333networks.com:28900: 0 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
