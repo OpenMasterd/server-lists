@@ -1,10 +1,10 @@
 # Server address list for The Operative: No One Lives Forever (nolf)
-# Last fetch (UTC): 2026-12-29T19:17:05Z
+# Last fetch (UTC): 2026-12-30T23:01:35Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 9
+# Active servers found: 10
 # Sources:
 #   - cache: 9 found
-#   - gamespy1://master.333networks.com:28900: 2 found
+#   - gamespy1://master.333networks.com:28900: 3 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
@@ -13,6 +13,7 @@
 23.166.200.214:27889
 23.166.200.214:27890
 23.166.200.214:27891
+45.134.140.150:27888
 65.109.237.130:27888
 80.203.73.162:27895
 148.251.90.86:50002

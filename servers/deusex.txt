@@ -1,10 +1,10 @@
 # Server address list for Deus Ex (deusex)
-# Last fetch (UTC): 2026-12-29T19:17:05Z
+# Last fetch (UTC): 2026-12-30T23:01:35Z
 # Category: Unreal Engine | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 73
+# Active servers found: 74
 # Sources:
-#   - cache: 72 found
-#   - gamespy1://master.333networks.com:28900: 8 found
+#   - cache: 73 found
+#   - gamespy1://master.333networks.com:28900: 3 found
 # Master connection issues (cached entries preserved):
 #   - gamespy1://master.openspy.net:28900: [Errno -2] Name or service not known
 # Format: ip:port
@@ -35,6 +35,7 @@
 46.142.84.182:17577
 46.142.84.197:17577
 46.142.84.200:17577
+46.142.84.229:17577
 46.142.84.231:17577
 46.142.84.233:17577
 46.142.85.8:17577

@@ -1,7 +1,7 @@
 # Server address list for IGI 2: Covert Strike (projectigi2r)
-# Last fetch (UTC): 2026-12-29T19:17:05Z
+# Last fetch (UTC): 2026-12-30T23:01:35Z
 # Category: GameSpy PC Classic | Protocol: gamespy1 | Default Port: 6500
-# Active servers found: 18
+# Active servers found: 19
 # Sources:
 #   - cache: 18 found
 #   - gamespy1://master.333networks.com:28900: 2 found
@@ -20,6 +20,7 @@
 39.44.156.132:26001
 39.47.166.6:26016
 39.58.135.187:26001
+39.58.148.160:26001
 81.70.38.151:26002
 151.234.202.91:39871
 178.254.32.194:26001
