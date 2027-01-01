@@ -1,10 +1,10 @@
 # Server address list for Nexuiz (nexuiz)
-# Last fetch (UTC): 2026-12-31T19:07:43Z
+# Last fetch (UTC): 2027-01-01T19:07:12Z
 # Category: idTech / Quake | Protocol: quake3 | Default Port: 27777
-# Active servers found: 57
+# Active servers found: 66
 # Sources:
-#   - cache: 50 found
-#   - quake3://dpmaster.deathmask.net:27950: 28 found
+#   - cache: 57 found
+#   - quake3://dpmaster.deathmask.net:27950: 29 found
 # Master connection issues (cached entries preserved):
 #   - quake3://dpmaster.tchr.no:27950: no response from master
 # Format: ip:port
@@ -20,6 +20,7 @@
 74.208.171.97:26000
 78.46.58.245:26000
 78.73.244.81:26000
+82.67.5.161:6826
 82.67.5.161:10295
 82.67.5.161:15496
 82.67.5.161:16029
@@ -27,15 +28,23 @@
 82.67.5.161:23349
 82.67.5.161:24477
 82.67.5.161:27085
+82.67.5.161:30865
+82.67.5.161:32364
+82.67.5.161:33874
 82.67.5.161:38994
 82.67.5.161:43198
 82.67.5.161:44569
 82.67.5.161:45619
 82.67.5.161:47064
+82.67.5.161:47096
 82.67.5.161:48920
 82.67.5.161:51147
+82.67.5.161:54733
+82.67.5.161:56567
 82.67.5.161:59528
+82.67.5.161:62089
 84.75.76.66:26004
+95.167.85.63:25569
 99.250.102.95:35289
 99.250.102.95:36403
 99.250.102.95:54187
